@@ -1,0 +1,15 @@
+# Binaries
+server
+client
+
+# Object files
+*.o
+
+# Editor files
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
